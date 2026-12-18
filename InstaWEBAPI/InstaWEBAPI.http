@@ -1,0 +1,6 @@
+@InstaWEBAPI_HostAddress = http://localhost:5016
+
+GET {{InstaWEBAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
